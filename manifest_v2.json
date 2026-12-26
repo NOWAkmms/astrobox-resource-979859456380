@@ -1,0 +1,43 @@
+{
+  "item": {
+    "id": "979859456380",
+    "restype": "watchface",
+    "name": "原生水果忍者（免费）",
+    "description": "这是一款玩法类似于Halfbrick Studios制作的休闲游戏《水果忍者》。\n\n本游戏基于海时空大佬制作的水果忍者稍加改动而成（已获该作者允许）。\n\n目前只支持小米手环 10pro的3.101.043固件，其他机型请勿下载 请勿下载 请勿下载（暂不适配其他机型）\n\n欢迎加入交流群捏",
+    "preview": [
+      "media/2446.png",
+      "media/2447.png",
+      "media/2468.png",
+      "media/2466.png",
+      "media/2449.png",
+      "media/2479.webp"
+    ],
+    "icon": "media/2471.png",
+    "cover": "media/2472.jpg",
+    "author": [
+      {
+        "name": "kmms",
+        "bindABAccount": true
+      },
+      {
+        "name": "海时空",
+        "bindABAccount": false
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=%2BH4smPM4gsGgSua9n4uyO5WLwbdGAuTemd7ri7q8W5KqcKovwCPJCF%2Bybb3lTP%2FC&busi_data=eyJncm91cENvZGUiOiIxMTMyNDkzNTI2IiwidG9rZW4iOiJtUVFQa05vQkVtMTd6YllmbUMxNXFUTHZzbzlndEM3RUVBMzdXTUwvbk93YnpJZVRRYW41b0NoRkFFZDR2RGR0IiwidWluIjoiMzk2NTM5ODUyNCJ9&data=3B9qDJjzeOWmQwvHg5sBbOfIdvPfSE2qma9im18uFZNHw_fsIJlaYPjcKEZsVM8tCqEpQ1k5I_tYYIrZXYrSFA&svctype=4&tempid=h5_group_info",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.0.1",
+      "file_name": "downloads/原生水果忍者（免费）.bin",
+      "versionCode": 65537
+    }
+  },
+  "ext": {}
+}
